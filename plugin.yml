@@ -1,0 +1,9 @@
+id: kidev.royal-guard
+name: Royal Guard
+version: 1.0.0
+author: kidev
+description: A local 2v2 mode without gates where both players of a team build only in front of their king.
+proleak: ">=0.8.0"
+entry: main.py
+icon: icon.png
+card: card.png
